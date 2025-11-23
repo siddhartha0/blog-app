@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "9836",
+      "email": "xinu@gmail.com",
+      "username": "xinu",
+      "password": "H@tepops00"
+    },
+    {
+      "id": "c080",
+      "email": "siddhartha.sunuwar@gmail.com",
+      "username": "siddhartha",
+      "password": "H@tepops00"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1763909901483",
+      "title": "Read JavaScript",
+      "tag": "#JAVASCRIPT",
+      "content": "<h2><strong>Introduction to Next.js 16</strong></h2><p>Next.js 16 brings exciting new features and improvements. Let's explore what's new in this version.</p><h3><strong>Key Features</strong></h3><ul><li><p>Improved performance</p></li><li><p>Better caching APIs</p></li><li><p>React Compiler support</p></li></ul><p>In this guide, we'll cov<em>er the essential features that make Next.js 16 a powerful framework for building modern web application</em>s.</p>",
+      "excerpt": "First learn basic",
+      "author": "Xinu",
+      "userId": "9836",
+      "date": "NOVEMBER 23, 2025",
+      "views": 0
+    }
+  ]
+}
