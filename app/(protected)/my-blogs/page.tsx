@@ -17,15 +17,15 @@ import { Blog } from '@/app/server-action/api/post/blog.type';
 export default function MyBlogPage() {
   const { data: userData } = useAuth();
 
-  const queryParams = buildQueryParams({
-    userId: userData?.user?.id,
-  });
-
-  const { data: blogData } = useGetBlogs(queryParams);
-
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingBlog, setEditingBlog] = useState<Blog | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+
+  const queryParams = buildQueryParams({
+    userId: userData?.user?.id,
+    search: searchQuery,
+  });
+  const { data: blogData } = useGetBlogs(queryParams);
 
   const modalRef = useOutsideClick(() => setIsModalOpen(false));
 
